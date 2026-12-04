@@ -1,0 +1,25 @@
+{
+  "name": "formularios-laboral-tramite-2",
+  "version": "1.0.0",
+  "description": "Proceso laboral: conciliación, demandas y escritos — Escritos de trámite II: 48 formularios revisados el 25-11-2026, cada uno convertido en una skill que lo rellena paso a paso. Para litigar en lo social: papeleta de conciliación ante el SMAC, reclamación previa, demandas (cantidad, reconocimiento de derechos, relación laboral, tutela), otrosíes, prueba, poder apud acta, acumulación y escritos de trámite ante la Sección de lo Social. Los recursos y la ejecución están en `formularios-recursos-y-ejecucion-laboral`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "author": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "displayName": "Proceso laboral: conciliación, demandas y escritos — Escritos de trámite II · España",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
+  "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",
+  "homepage": "https://jurisprudenciator.lexiaipro.org",
+  "termsOfServiceUrl": "https://jurisprudenciator.lexiaipro.org/terminos-y-condiciones",
+  "keywords": [
+    "jurisprudenciator",
+    "legal",
+    "españa",
+    "formularios",
+    "modelos",
+    "laboral",
+    "proceso-laboral"
+  ],
+  "repository": "https://github.com/DerechoVirtual/formularios-laboral-tramite-2"
+}
